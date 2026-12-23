@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.6.1] - 2026-12-23
+
+### Security
+
+- `assetlinks.json` trusts the new Android signing key. The previous one, the public React Native debug key, stays
+  listed until every user has reinstalled the app, so that links keep opening in older versions.
+
 ## [1.6.0] - 2026-09-15
 
 ### Added
@@ -99,7 +106,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Initial release.
 
-[unreleased]: https://github.com/marmottes-industries/villard-front/compare/v1.6.0...main
+[unreleased]: https://github.com/marmottes-industries/villard-front/compare/v1.6.1...main
+[1.6.1]: https://github.com/marmottes-industries/villard-front/compare/v1.6.0...v1.6.1
 [1.6.0]: https://github.com/marmottes-industries/villard-front/compare/v1.5.0...v1.6.0
 [1.5.0]: https://github.com/marmottes-industries/villard-front/compare/v1.4.0...v1.5.0
 [1.4.0]: https://github.com/marmottes-industries/villard-front/compare/v1.3.0...v1.4.0
